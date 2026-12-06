@@ -128,7 +128,7 @@ public class RunExamples {
                 // Loading documents from different sources
                 LoadDocumentFromLocalDisk.run();
                 LoadDocumentFromStream.run();
-                LoadDocumentFromUrl.run();
+                //LoadDocumentFromUrl.run();
 
                 //LoadDocumentFromFtp.run();
                 //LoadDocumentFromAmazonS3.run();
